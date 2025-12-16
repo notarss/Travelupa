@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "652629518854",
+    "project_id": "travelupa-5c949",
+    "storage_bucket": "travelupa-5c949.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:652629518854:android:e9d6eee1827cdd72f9b187",
+        "android_client_info": {
+          "package_name": "com.example.travelupa"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBSpLFH7YwBDmyrSkgANUR6mxgTFz3FfFM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
